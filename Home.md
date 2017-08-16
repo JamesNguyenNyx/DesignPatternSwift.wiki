@@ -36,3 +36,14 @@
 * The facade pattern can expose an easier-to-understand interface for a group of classes or library. If you have several related, complex, classes, you should consider creating a facade to provide a simplified way to interact with them.
 ### Is there anything to be careful about?
 * Be careful about creating a "God" object that knows about every other class in a system. A facade should have a single purpose, and it should stick to it. It's okay to create more than one facade. For example, if you notice a facade has functionality that some classes needed and other functionality that different classes need, consider splitting it into two or facades as necessary.
+## Delegation
+
+### What is it?
+* Delegation is where instead of performing an action itself, an object asks another helper object, or "delegate", to do a task.
+### When should you use it?
+* Delegation can help you break up large classes and create generic, reusable components. Delegate relationship are common throughout Apple framework, especially UIKit. Both dataSource and delegate objects actually follow a "delegate" pattern, as they both involve one object asks another to do something.
+### Is there anything to be careful about?
+* Delegates are extremely useful, but they can be overused too. Be careful about creating too many delegates for an object. If a controller needs several delegates, it may be an indicator that it's doing too much. In this case, consider creating multiple classes for specific cases, instead of catch-all class.
+### Alternatives
+* **Notification** - prefer for one-to-many, broadcast without a callback.
+* **Closures** - prefer for anonymous callbacks.
