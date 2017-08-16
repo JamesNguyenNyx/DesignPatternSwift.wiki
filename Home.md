@@ -17,7 +17,8 @@
 * The model-view-controller pattern separates objects into three types: models, views, and controllers. **Model** hold onto application data. They are often simple structures or direct subclasses of NSObject. **View** display visual elements and controls. They are usually subclasses of UIView. **Controller** coordinate between the model and view. They are usually subclasses of UIViewController.
 ### When should you use it?
 * Use this pattern as a starting point for creating an iOS app.
-`import UIKit
+`
+import UIKit
 
 class AddressViewController: UIViewController {
   
