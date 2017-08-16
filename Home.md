@@ -28,3 +28,11 @@
 * Instead, the view model is responsible for transforming the model into a useful form and configuring the view.
 ### When should you use it?
 * MVVM can help breakdown large view controllers into smaller component classes. It's especially helpful if a view controller is managing many subviews (for example, table view or collection view cells).
+
+## Facade
+### What is it?
+* A facade is a simplified interface to a complex system. It's named after an architectural facade; like buildings, a simple outward appearance can hide a vary complex structure.
+### When should you use it?
+* The facade pattern can expose an easier-to-understand interface for a group of classes or library. If you have several related, complex, classes, you should consider creating a facade to provide a simplified way to interact with them.
+### Is there anything to be careful about?
+* Be careful about creating a "God" object that knows about every other class in a system. A facade should have a single purpose, and it should stick to it. It's okay to create more than one facade. For example, if you notice a facade has functionality that some classes needed and other functionality that different classes need, consider splitting it into two or facades as necessary.
