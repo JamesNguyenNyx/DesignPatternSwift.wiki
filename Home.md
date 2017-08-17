@@ -56,3 +56,35 @@
 ### Is there anything to be careful about?
 * Be careful about overusing this pattern. In particular, if a behavior won't _ever_ change, it's okay to leave it directly within a context.
 * The trick to this pattern is knowing _when_ to pull out behaviors. It's okay to do this lazily as you go along.
+
+## 6. Factory Method
+### What is it?
+* The factory method pattern provides a means to instantiate objects without having to specify the exact class or way that objects should be created.
+### When should you use it?
+* This pattern is useful for abstracting creation details, grouping related objects together, and/or deferring object type creation until runtime.
+### Is there anything to be careful about?
+* Be careful that a reasonable default value exists when using this pattern.
+* If none exists, either consider using a simple factory instead (where the exact class is always known) or ensure no situation calls for a default value (e.g. every possible case has a defined value).
+
+## 7. Singleton
+### What is it?
+* The singleton pattern restricts a class to have only _one_ instance.
+* The "singleton plus" pattern is also common, in which there's a single "shared" instance, but it's also possible to create other instances too.
+### When should you use it?
+* The singleton pattern is appropriate when a class should be restricted to only one, shared instance.
+* You can use the singleton plus pattern when it makes sense to have a shared instance, but sometimes custom instances are also needed. An example of this is `NSFileManager`: you can use `NSFileManager.defaultManager` for the singleton instance, or create your own instance if you want to set its delegate.
+### Is there anything to be careful about?
+* The singleton pattern is easy to overuse.
+* If you encounter a situation where you're tempted to use a singleton, first consider other ways to accomplish your task.
+* For example, singletons are usually not appropriate for simply passing around shared state/model objects; instead, consider passing models into another class via an initializer or property.
+* If you actually do need a singleton, consider depending on a protocol instead of the singleton directly. This way, should your design change, you're less coupled to the implementation details of the singleton object.
+### Alternatives
+Initializer Injection
+*/
+/*:
+Setter Injection
+*/
+/*:
+Or a combination of both
+*/
+
