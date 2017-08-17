@@ -79,12 +79,8 @@
 * For example, singletons are usually not appropriate for simply passing around shared state/model objects; instead, consider passing models into another class via an initializer or property.
 * If you actually do need a singleton, consider depending on a protocol instead of the singleton directly. This way, should your design change, you're less coupled to the implementation details of the singleton object.
 ### Alternatives
-Initializer Injection
-*/
-/*:
-Setter Injection
-*/
-/*:
-Or a combination of both
-*/
+* Initializer Injection
+* Setter Injection
+* Or a combination of both
+
 
