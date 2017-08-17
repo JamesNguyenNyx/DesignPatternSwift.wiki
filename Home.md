@@ -12,7 +12,7 @@
 * Factory Method
 * Singleton
 
-## Model-View-Controller (MVC)
+## 1. Model-View-Controller (MVC)
 ### What is it?
 * The model-view-controller pattern separates objects into three types: models, views, and controllers. **Model** hold onto application data. They are often simple structures or direct subclasses of NSObject. **View** display visual elements and controls. They are usually subclasses of UIView. **Controller** coordinate between the model and view. They are usually subclasses of UIViewController.
 ### When should you use it?
@@ -20,7 +20,7 @@
 ### Is there anything to be careful about?
 * Watch out for view controller growing too big.
 
-## Model-View-ViewModel (MVVM)
+## 2. Model-View-ViewModel (MVVM)
 ### What is it?
 * The Model-View-ViewModel (MVVM) pattern is derived from the model-view-controller (MVC) pattern. It separates classes into three types: models, views, and view models. Both models and views are the same as in MVC. 
 * Controllers still exist, but their functionality is divided into "controller logic" and "view model" logic.
@@ -29,7 +29,7 @@
 ### When should you use it?
 * MVVM can help break down large view controllers into smaller component classes. It's especially helpful if a view controller is managing many subviews (for example, table view or collection view cells).
 
-## Facade
+## 3. Facade
 ### What is it?
 * A facade is a simplified interface to a complex system. It's named after an architectural facade; like buildings, a simple outward appearance can hide a very complex structure.
 ### When should you use it?
@@ -48,7 +48,7 @@
 * **Notification** - prefer for one-to-many, broadcast without a callback.
 * **Closures** - prefer for anonymous callbacks.
 
-## Strategy
+## 4. Strategy
 ### What is it?
 * The strategy pattern defines a family of interchangeable objects that can be exchanged at runtime.
 ### When should you use it?
