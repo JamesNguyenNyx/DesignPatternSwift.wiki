@@ -23,15 +23,15 @@
 ## Model-View-ViewModel (MVVM)
 ### What is it?
 * The Model-View-ViewModel (MVVM) pattern is derived from the model-view-controller (MVC) pattern. It separates classes into three types: models, views, and view models. Both models and views are the same as in MVC. 
-* Controllers still exist, but their functionality is divided into "controller logic" and "view model"logic.
-* The controller also stil coordinates between the model and view, but it's view configuration (for example, set up) is limited.
+* Controllers still exist, but their functionality is divided into "controller logic" and "view model" logic.
+* The controller also still coordinates between the model and view, but its view configuration (for example, set up) is limited.
 * Instead, the view model is responsible for transforming the model into a useful form and configuring the view.
 ### When should you use it?
-* MVVM can help breakdown large view controllers into smaller component classes. It's especially helpful if a view controller is managing many subviews (for example, table view or collection view cells).
+* MVVM can help break down large view controllers into smaller component classes. It's especially helpful if a view controller is managing many subviews (for example, table view or collection view cells).
 
 ## Facade
 ### What is it?
-* A facade is a simplified interface to a complex system. It's named after an architectural facade; like buildings, a simple outward appearance can hide a vary complex structure.
+* A facade is a simplified interface to a complex system. It's named after an architectural facade; like buildings, a simple outward appearance can hide a very complex structure.
 ### When should you use it?
 * The facade pattern can expose an easier-to-understand interface for a group of classes or library. If you have several related, complex, classes, you should consider creating a facade to provide a simplified way to interact with them.
 ### Is there anything to be careful about?
@@ -41,9 +41,18 @@
 ### What is it?
 * Delegation is where instead of performing an action itself, an object asks another helper object, or "delegate", to do a task.
 ### When should you use it?
-* Delegation can help you break up large classes and create generic, reusable components. Delegate relationship are common throughout Apple framework, especially UIKit. Both dataSource and delegate objects actually follow a "delegate" pattern, as they both involve one object asks another to do something.
+* Delegation can help you break up large classes and create generic, reusable components. Delegate relationship is common throughout Apple framework, especially UIKit. Both dataSource and delegate objects actually follow a "delegate" pattern, as they both involve one object asks another to do something.
 ### Is there anything to be careful about?
 * Delegates are extremely useful, but they can be overused too. Be careful about creating too many delegates for an object. If a controller needs several delegates, it may be an indicator that it's doing too much. In this case, consider creating multiple classes for specific cases, instead of catch-all class.
 ### Alternatives
 * **Notification** - prefer for one-to-many, broadcast without a callback.
 * **Closures** - prefer for anonymous callbacks.
+
+## Strategy
+### What is it?
+* The strategy pattern defines a family of interchangeable objects that can be exchanged at runtime.
+### When should you use it?
+* Use this pattern when you have several different behaviors or actions that are interchangeable.
+### Is there anything to be careful about?
+* Be careful about overusing this pattern. In particular, if a behavior won't _ever_ change, it's okay to leave it directly within a context.
+* The trick to this pattern is knowing _when_ to pull out behaviors. It's okay to do this lazily as you go along.
